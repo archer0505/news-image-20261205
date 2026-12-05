@@ -1,9 +1,13 @@
 // news-image-20261205 entry (Node 22, standard library only).
 //
 // The entry is the picture beside this file, entry.png: a 1024x1024 newspaper
-// front page summing up Saturday 5 December 2026 in six stories (Papua unrest,
-// Kyiv strikes, the Sarov blast, Lagarde chairing the WEF, a Hormuz
-// incident, and the Ebola outbreak). This program hands it in: it copies entry.png to
+// front page summing up Saturday 5 December 2026 in twenty-seven stories
+// (Papua unrest, Gambia's election, Ukraine's grid strikes, the Fort Hood
+// execution, the Doha Forum, SpiceJet's grounding, KZN gales, Venezuela's
+// rally, Meloni at Atreju, World Cup play-offs, Lagarde chairing the WEF,
+// the Ebola outbreak, a Falcon 9 launch, and fourteen more in the "also"
+// list, with a UTC timeline, a numbers strip, a world-map strip and a
+// date-check footer). This program hands it in: it copies entry.png to
 // /output/entry.png, the one file the judge reads, and checks the picture
 // against the gate's limits first so a bad picture is caught here, not by
 // the grader. No network, no randomness: two runs write identical bytes.
